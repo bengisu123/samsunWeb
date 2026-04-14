@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | SAMÜ Yazılım Mühendisliği</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">SAMÜ <span>| Yazılım</span></a>
+        </div>
+        <nav>
+            <a href="index.html">Anasayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="bolum-tanitimi.html">Bölüm Tanıtımı</a>
+            <a href="akademik-kadro.html">Akademik Kadro</a>
+            <a href="personel.html">Personel</a>
+            <a href="duyurular.html">Duyurular</a>
+            <a href="ders-plani.html">Ders Planı</a>
+            <a href="etkinlikler.html">Etkinlikler</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="iletisim.html" class="active">İletişim</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">İletişim</h1>
+        <p class="section-subtitle">Soru, görüş ve önerileriniz için bizimle iletişime geçin.</p>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Bölüm İletişim Bilgileri</h3>
+                <p><strong>Adres:</strong> Samsun Üniversitesi Ballıca Kampüsü, Yazılım Mühendisliği Bölümü, 19 Mayıs, Samsun, Türkiye</p>
+                <p><strong>Telefon:</strong> +90 362 313 00 00 (Dahili: 1234)</p>
+                <p><strong>E-Posta:</strong> yazilim@samsun.edu.tr</p>
+
+                <h3 style="margin-top: 40px;">Bizi Ziyaret Edin</h3>
+                <p>Hafta içi 08:30 - 17:30 saatleri arasında bölüm sekreterliğimize ulaşabilirsiniz.</p>
+            </div>
+
+            <div class="contact-form">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Mesajınız başarıyla gönderildi!');">
+                    <div class="form-group">
+                        <label for="name">Adınız Soyadınız</label>
+                        <input type="text" id="name" class="form-control" placeholder="Örn: Ali Yılmaz" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-posta Adresiniz</label>
+                        <input type="email" id="email" class="form-control" placeholder="Örn: ornek@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Konu</label>
+                        <input type="text" id="subject" class="form-control" placeholder="Mesajınızın konusu" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message" class="form-control" placeholder="Bize ne söylemek istersiniz?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Mesajı Gönder</button>
+                </form>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; border-radius: 12px; overflow: hidden; height: 400px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); background-color: #eaedf2;">
+            <iframe src="https://maps.google.com/maps?q=Samsun%20%C3%9Cniversitesi%20Ball%C4%B1ca%20Kamp%C3%BCs%C3%BC&t=&z=14&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>SAMÜ Yazılım</h3>
+                <p>Samsun Üniversitesi Yazılım Mühendisliği Bölümü olarak çağdaş eğitim anlayışımızla geleceğin mühendislerini yetiştiriyoruz.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="duyurular.html">Duyurular</a></li>
+                    <li><a href="etkinlikler.html">Etkinlikler</a></li>
+                    <li><a href="iletisim.html">Bize Ulaşın</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>İletişim Bilgileri</h3>
+                <p>📍 Samsun Üniversitesi Ballıca Kampüsü, 19 Mayıs, Samsun</p>
+                <p>✉️ yazilim@samsun.edu.tr</p>
+                <p>📞 +90 362 313 00 00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Samsun Üniversitesi Yazılım Mühendisliği Bölümü. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>
